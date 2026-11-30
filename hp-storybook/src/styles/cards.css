@@ -1,0 +1,151 @@
+/* =========================================================
+   Cards & Tiles
+   ========================================================= */
+
+/* ---------- Media / Placeholder ---------- */
+.hp-media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  width: 100%;
+  height: var(--media-h, 240px);
+  border-radius: var(--radius-md);
+  background: var(--hpi-mode-background-medium);
+  color: var(--hpi-mode-foreground-default);
+}
+.hp-media .hp-icon { --icon-size: 32px; color: var(--hpi-mode-foreground-light); }
+.hp-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* ---------- Category tile ---------- */
+.hp-category-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-16);
+  width: 216px;
+  padding: var(--space-24) var(--space-16);
+  border-radius: var(--radius-sm);
+  color: var(--hpi-mode-foreground-default);
+  text-align: center;
+}
+.hp-category-tile .hp-media { --media-h: 96px; width: 140px; }
+.hp-category-tile:hover, .hp-category-tile.is-hover { background: var(--hpi-mode-background-container-hover); }
+
+/* ---------- Card / Promo ---------- */
+.hp-card-promo { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-16); width: 100%; max-width: 676px; color: var(--hpi-mode-foreground-default); }
+.hp-card-promo .hp-media { --media-h: 380px; }
+.hp-card-promo__text { display: flex; flex-direction: column; gap: var(--space-8); }
+
+/* ---------- Card / Product ---------- */
+.hp-card-product {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-16);
+  width: 100%;
+  max-width: 330px;
+  padding: var(--space-24);
+  border: 1px solid var(--hpi-mode-stroke-decorative-default);
+  border-radius: var(--radius-md);
+  background: var(--hpi-mode-background-container-default);
+  color: var(--hpi-mode-foreground-default);
+}
+.hp-card-product .hp-media { --media-h: 200px; }
+.hp-card-product__text { display: flex; flex-direction: column; gap: var(--space-4); width: 100%; }
+.hp-card-product__spec { color: var(--hpi-mode-foreground-light); }
+.hp-card-product__price { display: flex; flex-direction: column; }
+.hp-card-product__price small { color: var(--hpi-mode-foreground-light); }
+
+/* ---------- Card / Story ---------- */
+.hp-card-story { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-16); width: 100%; max-width: 445px; color: var(--hpi-mode-foreground-default); }
+.hp-card-story .hp-media { --media-h: 250px; }
+
+/* ---------- Card / News ---------- */
+.hp-card-news { display: flex; flex-direction: column; gap: var(--space-8); width: 100%; max-width: 445px; padding-top: var(--space-16); border-top: 1px solid var(--hpi-mode-stroke-decorative-default); }
+.hp-card-news__date { color: var(--hpi-mode-foreground-light); }
+.hp-card-news__title { color: var(--hpi-mode-foreground-default); }
+.hp-card-news__body { color: var(--hpi-mode-foreground-medium); }
+a.hp-card-news:hover .hp-card-news__title { text-decoration: underline; }
+
+/* ---------- Support tile ---------- */
+.hp-support-tile {
+  display: flex;
+  align-items: center;
+  gap: var(--space-16);
+  width: 100%;
+  max-width: 330px;
+  padding: calc(var(--space-20) - 1px) calc(var(--space-24) - 1px);
+  border: 1px solid var(--hpi-mode-stroke-decorative-default);
+  border-radius: var(--radius-md);
+  background: var(--hpi-mode-background-container-default);
+  color: var(--hpi-mode-foreground-default);
+}
+.hp-support-tile__label { flex: 1 1 0; min-width: 0; }
+.hp-support-tile .hp-icon--chevron { --icon-size: 20px; }
+.hp-support-tile:hover, .hp-support-tile.is-hover { background: var(--hpi-mode-background-container-hover); border-color: var(--hpi-mode-stroke-decorative-hover); }
+
+/* ---------- Choice tile ---------- */
+.hp-choice-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-12);
+  width: 180px;
+  padding: calc(var(--space-24) - 1px) 0;
+  border: 1px solid var(--hpi-mode-stroke-decorative-default);
+  border-radius: var(--radius-md);
+  background: var(--hpi-mode-background-container-default);
+  color: var(--hpi-mode-foreground-default);
+  cursor: pointer;
+}
+.hp-choice-tile input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.hp-choice-tile .hp-icon { --icon-size: 32px; }
+.hp-choice-tile:hover { border-color: var(--hpi-mode-stroke-decorative-hover); }
+.hp-choice-tile:has(input:checked), .hp-choice-tile.is-selected {
+  border: 2px solid var(--hpi-theme-base-default);
+  padding: calc(var(--space-24) - 2px) 0;
+  background: var(--hpi-theme-background-default);
+}
+.hp-choice-tile:has(input:focus-visible) { outline: var(--focus-width) solid var(--hpi-mode-focus-default); outline-offset: 2px; }
+
+/* ---------- Plan card ---------- */
+.hp-plan-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-12);
+  width: 100%;
+  max-width: 330px;
+  padding: calc(var(--space-24) - 1px);
+  border: 1px solid var(--hpi-mode-stroke-decorative-default);
+  border-radius: var(--radius-md);
+  background: var(--hpi-mode-background-container-default);
+  color: var(--hpi-mode-foreground-default);
+}
+.hp-plan-card--highlight { border: 2px solid var(--hpi-theme-base-default); padding: calc(var(--space-24) - 2px); }
+.hp-plan-card__top { display: flex; align-items: center; justify-content: space-between; width: 100%; min-height: 20px; }
+.hp-plan-card__tier { color: var(--hpi-theme-base-default); }
+.hp-plan-card .hp-media { --media-h: 160px; }
+.hp-plan-card__type, .hp-plan-card__commitment, .hp-plan-card__price small { color: var(--hpi-mode-foreground-light); }
+.hp-plan-card__price { display: flex; flex-direction: column; gap: 2px; }
+.hp-plan-card__pages { color: var(--hpi-mode-foreground-medium); }
+
+/* ---------- Card / Product listing ---------- */
+.hp-card-listing {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-12);
+  width: 100%;
+  max-width: 330px;
+  padding: calc(var(--space-16) - 1px);
+  border: 1px solid var(--hpi-mode-stroke-decorative-default);
+  border-radius: var(--radius-md);
+  background: var(--hpi-mode-background-container-default);
+  color: var(--hpi-mode-foreground-default);
+}
+.hp-card-listing .hp-media { --media-h: 200px; }
+.hp-card-listing__specs { color: var(--hpi-mode-foreground-light); }

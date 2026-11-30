@@ -1,0 +1,46 @@
+/* Layout helpers used only by the Storybook foundation / showcase stories */
+.doc { display: flex; flex-direction: column; gap: 32px; color: var(--hpi-mode-foreground-default); }
+.doc h2 { font-weight: 500; font-size: 24px; line-height: 28px; }
+.doc h3 { font-weight: 500; font-size: 18px; line-height: 24px; }
+.doc p.lead { max-width: 900px; color: var(--hpi-mode-foreground-medium); }
+.doc code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: var(--hpi-mode-foreground-light); }
+
+.doc-ramp { display: grid; grid-template-columns: repeat(auto-fill, minmax(88px, 1fr)); gap: 8px; }
+.doc-swatch { display: flex; flex-direction: column; gap: 4px; font-size: 12px; line-height: 16px; }
+.doc-swatch__chip { height: 64px; border-radius: 8px; border: 1px solid var(--hpi-mode-stroke-decorative-default); }
+.doc-swatch b { font-weight: 500; font-size: 14px; line-height: 18px; }
+
+.doc-table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 18px; }
+.doc-table th { text-align: left; font-weight: 400; color: var(--hpi-mode-foreground-light); padding: 8px 12px 8px 0; border-bottom: 1px solid var(--hpi-mode-stroke-decorative-default); }
+.doc-table td { padding: 10px 12px 10px 0; border-bottom: 1px solid var(--hpi-mode-stroke-decorative-default); vertical-align: middle; }
+.doc-chip { display: inline-block; width: 120px; height: 36px; border-radius: 8px; border: 1px solid var(--hpi-mode-stroke-decorative-default); vertical-align: middle; }
+.doc-chip-label { display: block; margin-top: 4px; font-size: 11px; color: var(--hpi-mode-foreground-light); }
+
+.doc-type-row { display: grid; grid-template-columns: 260px 1fr; gap: 32px; align-items: center; padding: 20px 0; border-bottom: 1px solid var(--hpi-mode-stroke-decorative-default); }
+.doc-type-row small { display: block; color: var(--hpi-mode-foreground-light); font-size: 12px; line-height: 16px; }
+
+.doc-space-row { display: grid; grid-template-columns: 120px 60px auto 1fr; gap: 24px; align-items: center; font-size: 14px; }
+.doc-space-bar { height: 16px; border-radius: 3px; background: var(--hpi-theme-base-default); }
+
+.doc-grid { display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; }
+.doc-row { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
+.doc-row__label { width: 100px; flex: none; color: var(--hpi-mode-foreground-light); font-size: 14px; }
+.doc-panel { padding: 32px; border-radius: 16px; background: var(--hpi-mode-background-container-default); border: 1px solid var(--hpi-mode-stroke-decorative-default); }
+
+.doc-radius { width: 160px; height: 120px; background: var(--hpi-theme-background-default); border: 1px solid var(--hpi-theme-base-default); }
+.doc-surface { width: 280px; height: 140px; padding: 24px; border-radius: 16px; border: 1px solid var(--hpi-mode-stroke-decorative-default); display: flex; flex-direction: column; gap: 8px; }
+
+.doc-icons { display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 16px; }
+.doc-icon { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 16px 8px; border-radius: 8px; border: 1px solid var(--hpi-mode-stroke-decorative-default); background: var(--hpi-mode-background-container-default); font-size: 12px; color: var(--hpi-mode-foreground-medium); }
+
+.doc-cols-6 { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px; }
+.doc-cols-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.doc-cols-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.doc-cols-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+@media (max-width: 1100px) { .doc-cols-6 { grid-template-columns: repeat(3, minmax(0, 1fr)); } .doc-cols-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 767px) {
+  .doc-cols-6 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .doc-cols-4, .doc-cols-3, .doc-cols-2 { grid-template-columns: 1fr; }
+  .doc-type-row { grid-template-columns: 1fr; gap: 8px; }
+}
+.doc-cols-6 .hp-category-tile { width: 100%; }
