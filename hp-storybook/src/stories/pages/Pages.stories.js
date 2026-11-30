@@ -5,7 +5,7 @@ import {
 } from '../../components/index.js';
 
 export default {
-  title: 'Pages',
+  title: 'Pages/Screens',
   parameters: { layout: 'fullscreen' },
 };
 

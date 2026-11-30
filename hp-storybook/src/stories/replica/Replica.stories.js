@@ -1,7 +1,7 @@
 import { ReplicaHeader, ReplicaFooter, ReplicaStoreBar } from '../../components/index.js';
 
 export default {
-  title: 'Replica (hp.com today)',
+  title: 'Replica/hp.com today',
   parameters: {
     layout: 'fullscreen',
     docs: { description: { component: 'hp.com as it was on 30 Nov 2026, kept for before/after comparison with the redesign components.' } },

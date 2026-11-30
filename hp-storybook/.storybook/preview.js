@@ -47,7 +47,7 @@ const preview = {
     },
     options: {
       storySort: {
-        order: ['Introduction', 'Foundations', 'Components', 'Patterns', 'Replica (hp.com today)', 'Pages'],
+        order: ['Introduction', 'Foundations', 'Components', 'Patterns', 'Replica', 'Pages'],
       },
     },
   },

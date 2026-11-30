@@ -5,7 +5,7 @@ import {
 } from '../../components/index.js';
 
 export default {
-  title: 'Patterns',
+  title: 'Patterns/All patterns',
   parameters: { layout: 'padded' },
 };
 

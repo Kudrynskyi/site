@@ -18,7 +18,7 @@ npm run build-storybook  # static build in storybook-static/
 | Foundations | Colors, Typography, Spacing & Layout, Radius & Elevation, Icons | 4 primitive ramps + base, 32 Light/Dark semantic tokens, 12 text styles (Desktop/Tablet/Mobile), spacing scale, grid & breakpoints, radius, surfaces, focus ring, 25 icons |
 | Components | Buttons, Links & Icon buttons, Navigation, Cards & Tiles, Hero & Banners, Footer | Button (Style × Color × Size × State + focus ring + icon), Link, Icon button, Logo slot, Nav item, Search field, Header desktop/mobile, Media placeholder, Category tile, Card Promo/Product/Story/News, Support tile, Promo bar, Hero banner Light/Dark + Hero/Mobile, Footer link/column/region selector, Footer desktop/mobile |
 | Patterns | Patterns | Breadcrumb, Badge, Rating, Price block, Checkbox, Filter chip, Tab, Accordion item, Text field, Section header, Card/Product listing, Option selector, Quantity stepper, Plan card, Cart line item, Order summary, Steps, Choice tile, Store utility bar |
-| Replica (hp.com today) | Replica components | Header (desktop/tablet/mobile), dark Footer, Store bar with live countdown |
+| Replica | Replica components | Header (desktop/tablet/mobile), dark Footer, Store bar with live countdown |
 | Pages | Screens | Home, Category listing, Product detail, Cart, Drivers — assembled from the components |
 
 ## Structure
