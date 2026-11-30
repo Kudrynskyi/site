@@ -9,7 +9,10 @@ cd hp-storybook
 npm install
 npm run storybook        # dev server on http://localhost:6006
 npm run build-storybook  # static build in storybook-static/
+npm run build-pages      # rebuild the published copy in ../storybook/ (GitHub Pages)
 ```
+
+The built Storybook is committed in `/storybook` at the repo root, so GitHub Pages serves it at https://kudrynskyi.github.io/site/storybook/. Run `npm run build-pages` and commit `/storybook` after changing components.
 
 ## What's inside
 

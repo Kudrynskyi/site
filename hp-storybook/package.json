@@ -6,7 +6,8 @@
   "type": "module",
   "scripts": {
     "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build -o storybook-static"
+    "build-storybook": "storybook build -o storybook-static",
+    "build-pages": "storybook build -o ../storybook"
   },
   "devDependencies": {
     "@storybook/addon-essentials": "8.6.14",
