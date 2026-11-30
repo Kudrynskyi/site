@@ -1,0 +1,20 @@
+{
+  "name": "hp-design-system-storybook",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Storybook for the HP Design System (reconstructed from hp.com) Figma file",
+  "type": "module",
+  "scripts": {
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build -o storybook-static",
+    "build-pages": "storybook build -o ../storybook"
+  },
+  "devDependencies": {
+    "@storybook/addon-essentials": "8.6.14",
+    "@storybook/addon-a11y": "8.6.14",
+    "@storybook/html": "8.6.14",
+    "@storybook/html-vite": "8.6.14",
+    "storybook": "8.6.14",
+    "vite": "6.3.5"
+  }
+}

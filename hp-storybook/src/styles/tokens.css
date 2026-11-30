@@ -1,0 +1,241 @@
+/* =========================================================
+   HP Design System tokens — from the Figma file
+   "HP Design System (reconstructed from hp.com)".
+   Names mirror the hp.com CSS variables (--hpi-*).
+   ========================================================= */
+
+:root {
+  /* ---------- Primitive ramps ---------- */
+  --hpi-color-gray-0: #fafafa;
+  --hpi-color-gray-1: #f5f5f5;
+  --hpi-color-gray-2: #f0f0f0;
+  --hpi-color-gray-3: #e8e8e8;
+  --hpi-color-gray-4: #c2c2c2;
+  --hpi-color-gray-5: #a3a3a3;
+  --hpi-color-gray-6: #858585;
+  --hpi-color-gray-7: #636363;
+  --hpi-color-gray-8: #525252;
+  --hpi-color-gray-9: #3d3d3d;
+  --hpi-color-gray-10: #292929;
+  --hpi-color-gray-11: #212121;
+  --hpi-color-gray-12: #1a1a1a;
+
+  --hpi-color-electric-blue-0: #e4eefa;
+  --hpi-color-electric-blue-1: #c9e0fc;
+  --hpi-color-electric-blue-2: #b2d2ff;
+  --hpi-color-electric-blue-3: #8fbaff;
+  --hpi-color-electric-blue-4: #72a3ff;
+  --hpi-color-electric-blue-5: #518cff;
+  --hpi-color-electric-blue-6: #296ef9;
+  --hpi-color-electric-blue-7: #024ad8;
+  --hpi-color-electric-blue-8: #103fb2;
+  --hpi-color-electric-blue-9: #0e3191;
+  --hpi-color-electric-blue-10: #0c2877;
+  --hpi-color-electric-blue-11: #0a2162;
+  --hpi-color-electric-blue-12: #0a1d4e;
+
+  --hpi-color-power-storm-0: #dbeff7;
+  --hpi-color-power-storm-1: #bce2f0;
+  --hpi-color-power-storm-2: #a4d3e5;
+  --hpi-color-power-storm-3: #8ebdce;
+  --hpi-color-power-storm-4: #7fadbe;
+  --hpi-color-power-storm-5: #6d9aab;
+  --hpi-color-power-storm-6: #568393;
+  --hpi-color-power-storm-7: #447180;
+  --hpi-color-power-storm-8: #356373;
+  --hpi-color-power-storm-9: #235262;
+  --hpi-color-power-storm-10: #0e4353;
+  --hpi-color-power-storm-11: #003342;
+  --hpi-color-power-storm-12: #002935;
+
+  --hpi-color-orange-bloom-0: #fbe5e4;
+  --hpi-color-orange-bloom-1: #f9d4d2;
+  --hpi-color-orange-bloom-2: #ffb4b2;
+  --hpi-color-orange-bloom-3: #fc9292;
+  --hpi-color-orange-bloom-4: #fd7370;
+  --hpi-color-orange-bloom-5: #ff5050;
+  --hpi-color-orange-bloom-6: #e54041;
+  --hpi-color-orange-bloom-7: #cc2d32;
+  --hpi-color-orange-bloom-8: #b3262b;
+  --hpi-color-orange-bloom-9: #941f22;
+  --hpi-color-orange-bloom-10: #79191b;
+  --hpi-color-orange-bloom-11: #5a1313;
+  --hpi-color-orange-bloom-12: #4b0b0c;
+
+  --hpi-color-white: #ffffff;
+  --hpi-color-black: #000000;
+
+  /* ---------- Spacing (values the live site uses) ---------- */
+  --space-4: 4px;
+  --space-6: 6px;
+  --space-8: 8px;
+  --space-10: 10px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-30: 30px;
+  --space-36: 36px;
+  --space-50: 50px;
+  --space-70: 70px;
+
+  --hpi-default-padding: 36px;      /* desktop/tablet page margin */
+  --content-mobile-padding: 16px;   /* mobile page margin */
+  --hpi-bc-paddingTop: 50px;        /* banner section padding */
+  --container-max: 1680px;
+  --page-margin: var(--hpi-default-padding);
+
+  /* ---------- Radius ---------- */
+  --radius-none: 0px;
+  --radius-xs: 3px;
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-full: 999px;
+
+  /* ---------- Focus ---------- */
+  --hp-button-focus-outline: #ccdef5;
+  --focus-width: 3px;
+
+  /* ---------- Typography ---------- */
+  --font-family: 'Forma DJR Micro', 'Inter', Arial, sans-serif;
+  --weight-regular: 400;
+  --weight-medium: 500;
+
+  --type-heading-hero-size: 56px;     --type-heading-hero-lh: 56px;
+  --type-heading-feature-size: 44px;  --type-heading-feature-lh: 44px;
+  --type-heading-section-size: 32px;  --type-heading-section-lh: 32px;
+  --type-heading-card-size: 24px;     --type-heading-card-lh: 28px;
+  --type-title-tile-size: 18px;       --type-title-tile-lh: 24px;
+  --type-eyebrow-size: 16px;          --type-eyebrow-lh: 20px;
+  --type-body-large-size: 20px;       --type-body-large-lh: 24px;
+  --type-body-default-size: 16px;     --type-body-default-lh: 24px;
+  --type-body-small-size: 14px;       --type-body-small-lh: 24px;
+  --type-label-button-size: 16px;     --type-label-button-lh: 20px;
+  --type-link-small-size: 14px;       --type-link-small-lh: 18px;
+  --type-caption-size: 12px;          --type-caption-lh: 16px;
+}
+
+/* Tablet 1024 */
+@media (max-width: 1279px) {
+  :root {
+    --type-heading-hero-size: 44px;     --type-heading-hero-lh: 44px;
+    --type-heading-feature-size: 36px;  --type-heading-feature-lh: 36px;
+    --type-heading-section-size: 28px;  --type-heading-section-lh: 28px;
+    --type-heading-card-size: 20px;     --type-heading-card-lh: 24px;
+    --type-eyebrow-size: 14px;          --type-eyebrow-lh: 20px;
+    --type-body-large-size: 18px;       --type-body-large-lh: 24px;
+  }
+}
+
+/* Mobile 375 */
+@media (max-width: 767px) {
+  :root {
+    --type-heading-hero-size: 36px;     --type-heading-hero-lh: 36px;
+    --type-heading-feature-size: 32px;  --type-heading-feature-lh: 32px;
+    --type-heading-section-size: 24px;  --type-heading-section-lh: 24px;
+    --type-heading-card-size: 18px;     --type-heading-card-lh: 24px;
+    --type-title-tile-size: 16px;       --type-title-tile-lh: 20px;
+    --type-eyebrow-size: 12px;          --type-eyebrow-lh: 16px;
+    --page-margin: var(--content-mobile-padding);
+  }
+}
+
+/* ---------- Semantic tokens: Light (default) ---------- */
+:root,
+[data-hpi-mode='light'] {
+  --hpi-mode-background-default: #f5f5f5;
+  --hpi-mode-background-medium: #f0f0f0;
+  --hpi-mode-background-disabled: #e8e8e8;
+  --hpi-mode-background-container-default: #ffffff;
+  --hpi-mode-background-container-hover: #f5f5f5;
+  --hpi-mode-background-container-active: #f0f0f0;
+
+  --hpi-mode-foreground-default: #1a1a1a;
+  --hpi-mode-foreground-medium: #3d3d3d;
+  --hpi-mode-foreground-light: #636363;
+  --hpi-mode-foreground-disabled: #a3a3a3;
+
+  --hpi-mode-stroke-decorative-default: #e8e8e8;
+  --hpi-mode-stroke-decorative-hover: #c2c2c2;
+  --hpi-mode-stroke-decorative-active: #a3a3a3;
+  --hpi-mode-stroke-informative-default: #858585;
+  --hpi-mode-stroke-informative-hover: #636363;
+  --hpi-mode-stroke-informative-active: #525252;
+
+  --hpi-mode-focus-default: #0e3191;
+  --hpi-mode-focus-inverse: #ffffff;
+
+  --hpi-theme-base-default: #024ad8;
+  --hpi-theme-base-hover: #103fb2;
+  --hpi-theme-base-active: #0e3191;
+  --hpi-theme-background-default: #e4eefa;
+  --hpi-theme-background-hover: #c9e0fc;
+  --hpi-theme-background-active: #b2d2ff;
+  --hpi-theme-foreground-default: #ffffff;
+  --hpi-theme-foreground-hover: #ffffff;
+  --hpi-theme-foreground-active: #ffffff;
+
+  --hpi-mode-effects-drop-shadow: rgba(26, 26, 26, 0.2);
+  --hpi-mode-effects-glasswall: rgba(26, 26, 26, 0.5);
+  --hpi-mode-effects-highlight-default: rgba(81, 140, 255, 0.1);
+  --hpi-mode-effects-highlight-hover: rgba(114, 163, 255, 0.3);
+  --hpi-mode-effects-highlight-active: rgba(143, 186, 255, 0.6);
+
+  /* Pattern tokens bound to primitives in Figma */
+  --hpi-sale-background: var(--hpi-color-orange-bloom-0);
+  --hpi-sale-foreground: var(--hpi-color-orange-bloom-9);
+
+  color-scheme: light;
+}
+
+/* ---------- Semantic tokens: Dark ---------- */
+[data-hpi-mode='dark'] {
+  --hpi-mode-background-default: #1a1a1a;
+  --hpi-mode-background-medium: #292929;
+  --hpi-mode-background-disabled: #3d3d3d;
+  --hpi-mode-background-container-default: #212121;
+  --hpi-mode-background-container-hover: #292929;
+  --hpi-mode-background-container-active: #3d3d3d;
+
+  --hpi-mode-foreground-default: #ffffff;
+  --hpi-mode-foreground-medium: #e8e8e8;
+  --hpi-mode-foreground-light: #a3a3a3;
+  --hpi-mode-foreground-disabled: #636363;
+
+  --hpi-mode-stroke-decorative-default: #525252;
+  --hpi-mode-stroke-decorative-hover: #636363;
+  --hpi-mode-stroke-decorative-active: #858585;
+  --hpi-mode-stroke-informative-default: #858585;
+  --hpi-mode-stroke-informative-hover: #a3a3a3;
+  --hpi-mode-stroke-informative-active: #c2c2c2;
+
+  --hpi-mode-focus-default: #b2d2ff;
+  --hpi-mode-focus-inverse: #212121;
+
+  --hpi-theme-base-default: #e8e8e8;
+  --hpi-theme-base-hover: #c2c2c2;
+  --hpi-theme-base-active: #a3a3a3;
+  --hpi-theme-background-default: #292929;
+  --hpi-theme-background-hover: rgba(133, 133, 133, 0.2);
+  --hpi-theme-background-active: rgba(133, 133, 133, 0.3);
+  --hpi-theme-foreground-default: #1a1a1a;
+  --hpi-theme-foreground-hover: #1a1a1a;
+  --hpi-theme-foreground-active: #1a1a1a;
+
+  --hpi-mode-effects-drop-shadow: rgba(0, 0, 0, 0.4);
+  --hpi-mode-effects-glasswall: rgba(26, 26, 26, 0.7);
+  --hpi-mode-effects-highlight-default: rgba(2, 74, 216, 0.1);
+  --hpi-mode-effects-highlight-hover: rgba(16, 63, 178, 0.3);
+  --hpi-mode-effects-highlight-active: rgba(14, 49, 145, 0.6);
+
+  color-scheme: dark;
+}
+
+:root {
+  --shadow-overlay: 0 4px 16px 0 var(--hpi-mode-effects-drop-shadow);
+}
+[data-hpi-mode] {
+  --shadow-overlay: 0 4px 16px 0 var(--hpi-mode-effects-drop-shadow);
+  /* Re-resolve text colour so nested mode scopes don't inherit the parent's computed colour */
+  color: var(--hpi-mode-foreground-default);
+}

@@ -1,0 +1,25 @@
+import { Meta } from '@storybook/blocks';
+
+<Meta title="Introduction" />
+
+# HP Design System — Storybook
+
+Code implementation of the Figma file **“HP Design System (reconstructed from hp.com)”**. Every component page in the file has a matching section here, built with plain HTML + CSS custom properties so it drops into any stack.
+
+| Section | What's inside |
+| --- | --- |
+| **Foundations** | Colour ramps and Light/Dark semantic tokens, type scale (Desktop / Tablet / Mobile), spacing & grid, radius, elevation, focus, icons |
+| **Components** | Button, Link, Icon button, Navigation (Logo slot, Nav item, Search field, Header desktop/mobile), Cards & Tiles, Hero & Banners, Footer |
+| **Patterns** | Breadcrumb, Badge, Rating, Price block, Checkbox, Filter chip, Tab, Accordion, Text field, Section header, Product listing card, Option selector, Quantity stepper, Plan card, Cart line item, Order summary, Steps, Choice tile, Store utility bar |
+| **Replica** | Header, Footer and Store bar as hp.com looked on 30 Nov 2026 |
+| **Pages** | Home, Category listing, Product detail, Cart and Drivers assembled from the components |
+
+## Using it
+
+- **Mode** toolbar control switches every story between the Light and Dark semantic token sets (`[data-hpi-mode="dark"]` on any element does the same in your own markup).
+- **Viewport** toolbar has the three design breakpoints: Desktop 1440, Tablet 1024, Mobile 375. Type and margins step down automatically.
+- Components are functions that return HTML strings, e.g. `Button({ label: 'Shop', style: 'secondary' })`, exported from `src/components/index.js`. Styles live in `src/styles/` and token names match hp.com's CSS variables (`--hpi-mode-foreground-default`, `--hpi-theme-base-default`, …).
+
+## Placeholders
+
+As in the Figma file: **Inter** stands in for Forma DJR Micro, the **Logo slot** stands in for the approved HP logo, icons are generic 24 px placeholders for the hp.com icon set, and prices are sample content.

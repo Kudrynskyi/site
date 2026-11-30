@@ -1,0 +1,51 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--font-family);
+  font-size: var(--type-body-default-size);
+  line-height: var(--type-body-default-lh);
+  color: var(--hpi-mode-foreground-default);
+  background: var(--hpi-mode-background-default);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Storybook mode wrapper: carries the semantic tokens for the selected mode. */
+.sb-mode-scope { color: var(--hpi-mode-foreground-default); }
+
+button, input, select { font: inherit; color: inherit; }
+a { color: inherit; text-decoration: none; }
+p, h1, h2, h3, h4, ul, ol { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+
+:focus-visible { outline: var(--focus-width) solid var(--hpi-mode-focus-default); outline-offset: 2px; }
+
+.visually-hidden {
+  position: absolute !important; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap; border: 0; padding: 0; margin: -1px;
+}
+
+/* ---------- Text styles ---------- */
+.t-heading-hero    { font-weight: 500; font-size: var(--type-heading-hero-size);    line-height: var(--type-heading-hero-lh); }
+.t-heading-feature { font-weight: 500; font-size: var(--type-heading-feature-size); line-height: var(--type-heading-feature-lh); }
+.t-heading-section { font-weight: 500; font-size: var(--type-heading-section-size); line-height: var(--type-heading-section-lh); }
+.t-heading-card    { font-weight: 500; font-size: var(--type-heading-card-size);    line-height: var(--type-heading-card-lh); }
+.t-title-tile      { font-weight: 500; font-size: var(--type-title-tile-size);      line-height: var(--type-title-tile-lh); }
+.t-eyebrow         { font-weight: 500; font-size: var(--type-eyebrow-size);         line-height: var(--type-eyebrow-lh); }
+.t-body-large      { font-weight: 400; font-size: var(--type-body-large-size);      line-height: var(--type-body-large-lh); }
+.t-body-default    { font-weight: 400; font-size: var(--type-body-default-size);    line-height: var(--type-body-default-lh); }
+.t-body-small      { font-weight: 400; font-size: var(--type-body-small-size);      line-height: var(--type-body-small-lh); }
+.t-label-button    { font-weight: 400; font-size: var(--type-label-button-size);    line-height: var(--type-label-button-lh); }
+.t-link-small      { font-weight: 400; font-size: var(--type-link-small-size);      line-height: var(--type-link-small-lh); }
+.t-caption         { font-weight: 400; font-size: var(--type-caption-size);         line-height: var(--type-caption-lh); }
+
+/* ---------- Icon (mask so colour follows currentColor) ---------- */
+.hp-icon {
+  display: inline-block;
+  flex: none;
+  width: var(--icon-size, 24px);
+  height: var(--icon-size, 24px);
+  background-color: currentColor;
+  -webkit-mask: var(--icon) center / contain no-repeat;
+          mask: var(--icon) center / contain no-repeat;
+}

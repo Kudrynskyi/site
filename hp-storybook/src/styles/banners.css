@@ -1,0 +1,82 @@
+/* =========================================================
+   Hero & Banners
+   ========================================================= */
+
+/* ---------- Banner / Promo bar ---------- */
+.hp-promo-bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0 var(--space-16);
+  min-height: 44px;
+  padding: var(--space-10) 56px;
+  background: var(--hpi-theme-base-default);
+  color: var(--hpi-theme-foreground-default);
+  font-size: var(--type-body-default-size);
+  line-height: var(--type-body-default-lh);
+  text-align: center;
+}
+.hp-promo-bar__link { color: inherit; }
+.hp-promo-bar__link:hover { text-decoration: underline; text-underline-offset: 2px; }
+.hp-promo-bar__close {
+  position: absolute; right: var(--space-8); top: 50%; transform: translateY(-50%);
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 36px; height: 36px; border: 0; border-radius: var(--radius-full);
+  background: transparent; color: inherit; cursor: pointer;
+}
+.hp-promo-bar__close .hp-icon { --icon-size: 20px; }
+.hp-promo-bar__close:hover { background: rgba(255, 255, 255, .15); }
+.hp-promo-bar__close:focus-visible { outline-color: var(--hpi-mode-focus-inverse); outline-offset: -2px; }
+.hp-promo-bar[hidden] { display: none; }
+
+/* ---------- Hero banner ---------- */
+.hp-hero {
+  display: flex;
+  align-items: center;
+  gap: var(--space-36);
+  min-height: 600px;
+  padding: var(--hpi-bc-paddingTop) var(--page-margin);
+  background: var(--hpi-mode-background-default);
+  color: var(--hpi-mode-foreground-default);
+}
+.hp-hero__content { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-16); flex: 0 0 560px; max-width: 560px; }
+.hp-hero__actions { display: flex; flex-wrap: wrap; gap: var(--space-12); }
+.hp-hero__media { flex: 1 1 0; min-width: 0; align-self: stretch; }
+.hp-hero__media .hp-media { height: 100%; min-height: 500px; }
+
+/* Hero / Mobile — stacked layout (also the responsive behaviour) */
+.hp-hero--mobile {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-16);
+  min-height: 0;
+  padding: var(--space-24) var(--content-mobile-padding) 32px;
+  /* Typography preset to Mobile 375 */
+  --type-heading-hero-size: 36px; --type-heading-hero-lh: 36px;
+  --type-heading-card-size: 18px; --type-heading-card-lh: 24px;
+  --type-eyebrow-size: 12px;      --type-eyebrow-lh: 16px;
+}
+.hp-hero--mobile .hp-hero__media { order: -1; width: 100%; align-self: auto; }
+.hp-hero--mobile .hp-hero__media .hp-media { height: 220px; min-height: 0; }
+.hp-hero--mobile .hp-hero__content { flex: none; max-width: none; width: 100%; }
+.hp-hero--mobile .hp-hero__actions { flex-direction: column; width: 100%; }
+.hp-hero--mobile .hp-hero__actions .hp-btn { width: 100%; }
+
+@media (max-width: 1100px) {
+  .hp-hero:not(.hp-hero--mobile) { min-height: 0; }
+  .hp-hero:not(.hp-hero--mobile) .hp-hero__content { flex-basis: 45%; }
+  .hp-hero:not(.hp-hero--mobile) .hp-hero__media .hp-media { min-height: 420px; }
+}
+@media (max-width: 767px) {
+  .hp-hero:not(.hp-hero--mobile) { flex-direction: column; align-items: flex-start; gap: var(--space-16); padding: var(--space-24) var(--content-mobile-padding) 32px; }
+  .hp-hero:not(.hp-hero--mobile) .hp-hero__media { order: -1; width: 100%; align-self: auto; }
+  .hp-hero:not(.hp-hero--mobile) .hp-hero__media .hp-media { height: 220px; min-height: 0; }
+  .hp-hero:not(.hp-hero--mobile) .hp-hero__content { flex: none; max-width: none; width: 100%; }
+  .hp-hero:not(.hp-hero--mobile) .hp-hero__actions { flex-direction: column; width: 100%; }
+  .hp-hero:not(.hp-hero--mobile) .hp-hero__actions .hp-btn { width: 100%; }
+}
+
+/* ---------- Section header ---------- */
+.hp-section-header { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--space-16); width: 100%; color: var(--hpi-mode-foreground-default); }
